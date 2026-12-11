@@ -1,0 +1,21 @@
+Théophile :
+Création de la mobilité du smiley et des bulles de savon et sucre, possibilité de manger les bulles en plus et taille des bulles.
+
+Iliass :
+mobilité des bulles de savon et création des menues et règles, tout ce qui relève de lancement du jeu et accessibilité . 
+
+V5
+
+Théophile : rassemblement officiel des 2 codes avec l'ajout d'un niveau 2 ou la vitesse change et l'ajout des scores et auusi de mourir et rajout bulles de sucres
+
+Iliass : partie graphique les images et menue
+
+V6
+
+Théophile : rajout complet du niveau 2 avec les bon et des effets en plus
+
+Illias : nouvelles images  
+
+V7
+Théophile :jeu terminé avec l'ajout des sons et commentaire et cahiers de charges respecté
+
